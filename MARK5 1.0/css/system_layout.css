@@ -1,0 +1,7 @@
+@charset "UTF-8";
+div#header{width:100%;}
+div#wrapper{float:left;width:100%}
+div#content{margin: 0 220px 0 280px;min-width:320px;}
+div#navigation{float:left;width:280px;margin-left:-100%;z-index:2;position:relative;}
+div#extra{float:left;width:220px;margin-left:-220px;z-index:2;position:relative;}
+div#footer{clear:left;width:100%}

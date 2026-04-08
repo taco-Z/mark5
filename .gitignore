@@ -1,0 +1,7 @@
+.env
+.env.*
+secret.json
+config.local.json
+data/*.bak
+data/*.tmp
+public/uploads/

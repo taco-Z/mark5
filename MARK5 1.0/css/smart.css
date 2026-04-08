@@ -1,0 +1,262 @@
+@charset "UTF-8";
+html,body{
+	margin:0;
+	padding:0;
+	height:100%;
+}
+body {
+	background-image: url("../img/def/body_back.jpg");
+	background-attachment:fixed;
+	font-family: Arial;
+	font-size: small;
+}
+ul {
+	list-style-position:outside;
+	list-style-type: square;
+	color: #ccff00;
+	margin: 0 0 0 2em;
+	padding: 0;
+	font-size: 13px;
+	font-style: oblique;
+	font-weight: bold;
+	line-height: 200%;
+}
+a{
+	color: #ffffff;
+	text-decoration: none;
+}
+a:link {
+	color: #ffffff;
+	text-decoration: none;
+}
+a:visited {
+	color: #ffffff;
+	text-decoration: none;
+}
+a:hover {
+	color: #ffffff;
+	text-decoration: underline;
+}
+a:active {
+	color: #ffffff;
+	text-decoration: none;
+}
+table {
+	margin: 0;
+	padding: 0;
+	background-color: none;
+	border: none;
+	font-family: Arial;
+	color: #ffffff;
+	font-size: 13px;
+}
+td{
+	padding: 5px;
+}
+textarea {
+	width: 95%;
+	height: 10em;
+	line-height: 1.5em;
+}
+input[type=text]{
+	width: 95%;
+}
+
+
+
+
+header {
+	background-image: url("../img/def/head_back.png");
+	margin: 0;
+	padding: 0;
+	text-align: left;
+	height: 90px;
+}
+footer {
+	background-image: url("../img/def/foot_back.png");
+	margin: 0;
+	padding: 0;
+	text-align: center;
+	color: #222222;
+	font-size: 13px;
+	font-style: oblique;
+	font-weight: bold;
+	line-height: 200%;
+}
+
+.navi_block {
+	background-image: url("../img/def/content_back.png");
+	text-align: left;
+	margin: 10px;
+	padding: 0;
+}
+.navi_title {
+	margin: 0px;
+	padding: 8px;
+	text-align: center;
+	color: #3399ff;
+	font-size: 16px;
+	font-style: italic;
+	font-weight: bold;
+	line-height: 100%;
+}
+.navi_body {
+	margin: 0px;
+	padding: 5px;
+	text-align: left;
+	color: #ffffff;
+	font-size: 13px;
+	line-height: 150%;
+}
+
+
+
+.content_block_list {
+	background-image: url("../img/def/content_back.png");
+	text-align: left;
+	background-color: none;
+	margin: 3px;
+	padding: 0;
+	width:150px;
+	float:left;
+}
+.content_pic {
+	margin: 0px;
+	padding: 0px;
+	text-align:center;
+}
+img.list {
+	width:150px;
+}
+img.article {
+	width:100%;
+}
+.sns {
+	text-align: center;
+	margin: 3px;
+	padding: 3px;
+}
+.pager{
+	font-size: 16px;
+	font-weight:bold;
+	margin: 0px;
+	padding: 5px;
+	clear: both;
+}
+
+
+
+.content_block {
+	background-image: url("../img/def/content_back.png");
+	margin: 10px;
+	padding: 0;
+}
+.content_title {
+	margin: 8px;
+	padding: 8px;
+	text-align: center;
+	color: #3399ff;
+	font-size: 16px;
+	font-style: italic;
+	font-weight: bold;
+	line-height: 100%;
+	border-bottom: solid 1px #FFFFFF;
+}
+.content_intro {
+	margin: 0px;
+	padding: 5px;
+	text-align: left;
+	color: #ffffff;
+	font-size: 13px;
+	line-height: 150%;
+}
+.content_body {
+	margin: 0px;
+	padding: 5px;
+	text-align: left;
+	color: #ffffff;
+	font-size: 13px;
+	line-height: 150%;
+}
+
+
+
+.extra_block {
+	background-image: url("../img/def/content_back.png");
+	text-align: left;	
+	margin: 10px;
+	padding: 0;
+}
+.extra_title {
+	margin: 0px;
+	padding: 8px;
+	text-align: center;
+	color: #3399ff;
+	font-size: 16px;
+	font-style: italic;
+	font-weight: bold;
+	line-height: 100%;
+}
+.extra_body {
+	margin: 0px;
+	padding: 5px;
+	text-align: left;
+	color: #ffffff;
+	font-size: 13px;
+	line-height: 150%;
+}
+
+
+
+#tabArticle {
+	margin: 0 0 0 1em;
+	padding: 0;
+	list-style-type: none;
+	text-align: left;
+	color: #ffffff;
+	font-size: 13px;
+	font-style: normal;
+	font-weight: normal;
+	list-style-type: none;
+}
+#tabArticle {
+	margin: 0 0 0 1em;
+	padding: 0;
+	list-style-type: none;
+	text-align: left;
+	color: #ffffff;
+	font-size: 13px;
+	font-style: normal;
+	font-weight: normal;
+	list-style-type: none;
+}
+#tabNav {
+	list-style-type: none;
+	margin: 0;
+	padding: 0;
+	padding-left: 5;
+	border-bottom: 2px solid #333;
+	height: 1.5em;
+	line-height: 180%;
+	overflow: hidden;
+}
+#tabNav li {
+	float: left;
+	width: 100px;
+	height: 1.5em;
+	font-size: 11px;
+}
+#tabNav li a {
+	display: block;
+	width: 100px;
+	height: 1.5em;
+	border: 1px solid #777;
+	border-bottom: 0;
+	color: #777;
+	text-align: center;
+}
+#tabNav li a:hover,
+#tabNav li.tabParent a {
+	border-color: #ffffff;
+	color: #ffffff;
+}
